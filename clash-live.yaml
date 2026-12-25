@@ -1,0 +1,28 @@
+mixed-port: 7890
+allow-lan: false
+mode: global
+log-level: warning
+proxies:
+- {name: "🇺🇸 US-USA-5", server: 68.67.199.44, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇺🇸 US-USA-9", server: 188.208.48.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇺🇸 US-HY12", server: 137.175.82.42, port: 20022, type: hysteria, auth_str: dongtaiwang.com, up: 20, down: 20, sni: bing.com, skip-cert-verify: true, alpn: [h3]}
+- {name: "🇺🇸 US-HY8", server: 137.175.82.44, port: 20022, type: hysteria, auth_str: dongtaiwang.com, up: 11, down: 55, sni: bing.com, skip-cert-verify: true, alpn: [h3]}
+- {name: "🇺🇸 US-HY3", server: 204.202.24.21, port: 35678, type: hysteria, auth_str: dongtaiwang.com, up: "20 Mbps", down: "20 Mbps", sni: www.bing.com, skip-cert-verify: true, alpn: [h3]}
+- {name: "🇩🇪 DE-12", server: 64.204.147.161, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇩🇪 DE-8", server: 64.204.147.53, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇩🇪 DE-4", server: 64.204.147.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇩🇪 DE-11", server: 64.204.147.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇮🇹 IT-3", server: 202.50.253.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇭🇰 HK-1", server: 204.115.18.151, port: 8443, type: hysteria2, password: 0c89122e-8757-4e76-bae2-c3b47d581b53, sni: hk01.static-s3.org, skip-cert-verify: true}
+- {name: "🇸🇬 SG-2", server: 91.124.168.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+- {name: "🇸🇬 SG-SS", server: 91.124.168.9, port: 19999, type: ss, cipher: aes-256-gcm, password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+- {name: "🇫🇷 FR-HY2", server: 195.154.44.227, port: 55668, type: hysteria, auth_str: github.com/Alvin9999-newpac/fanqiang, up: 20, down: 20, skip-cert-verify: true, alpn: [h3]}
+- {name: "🇫🇷 FR-HY1", server: 62.210.70.191, port: 33221, type: hysteria, auth_str: dongtaiwang.com, up: "11 Mbps", down: "55 Mbps", sni: bing.com, skip-cert-verify: true, alpn: [h3]}
+- {name: "🇧🇷 BR-SS1", server: 151.244.213.9, port: 19999, type: ss, cipher: aes-256-gcm, password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", udp: true}
+- {name: "🇧🇷 BR-5", server: 151.244.213.42, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, skip-cert-verify: true, udp: true}
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies: ["🇺🇸 US-USA-5", "🇺🇸 US-USA-9", "🇺🇸 US-HY12", "🇺🇸 US-HY8", "🇺🇸 US-HY3", "🇩🇪 DE-12", "🇩🇪 DE-8", "🇩🇪 DE-4", "🇩🇪 DE-11", "🇮🇹 IT-3", "🇭🇰 HK-1", "🇸🇬 SG-2", "🇸🇬 SG-SS", "🇫🇷 FR-HY2", "🇫🇷 FR-HY1", "🇧🇷 BR-SS1", "🇧🇷 BR-5"]
+rules:
+- MATCH,PROXY
