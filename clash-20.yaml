@@ -1,0 +1,124 @@
+mixed-port: 7890
+allow-lan: false
+mode: global
+log-level: info
+proxies:
+- name: "US-139909-1"
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: 54.213.89.22
+  skip-cert-verify: true
+  sni: vk.com
+  tls: false
+  type: hysteria2
+- name: "AE-vless-1"
+  network: ws
+  port: 14430
+  server: 95.174.68.188
+  servername: 95.174.68.188
+  tls: false
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  ws-opts:
+    headers:
+      Host: 95.174.68.188
+    path: /vless
+- name: "AE-vless-2"
+  network: ws
+  port: 22573
+  server: 84.235.244.108
+  servername: uae.unixzone.us
+  tls: false
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  ws-opts:
+    headers:
+      Host: uae.unixzone.us
+    path: /
+- name: "GB-vless-1"
+  port: 4443
+  server: 57.129.131.200
+  tls: false
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: "CA-vless-1"
+  client-fingerprint: chrome
+  network: ws
+  port: 8443
+  server: 104.26.14.111
+  servername: lfk45ky1.zibayeman.com
+  tls: true
+  type: vless
+  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  ws-opts:
+    headers:
+      Host: lfk45ky1.zibayeman.com
+    path: /
+- name: "SG-vless-1"
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: www.getlucky.com
+  servername: vp60.cc.cd
+  tls: true
+  type: vless
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp60.cc.cd
+    path: /ws
+- name: "FR-vless-1"
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
+  tls: false
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
+- name: "NL-vless-1"
+  port: 80
+  server: sc-thenetherlands1.09vpn.com
+  tls: false
+  type: vless
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  ws-opts:
+    path: /vless/
+- name: "PL-vless-1"
+  port: 443
+  server: 144.31.171.12
+  tls: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+- name: "US-vless-3"
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.21.84.217
+  servername: ws.holograms.media
+  tls: true
+  type: vless
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  ws-opts:
+    headers:
+      Host: ws.holograms.media
+    path: /ws
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - "US-139909-1"
+  - "AE-vless-1"
+  - "AE-vless-2"
+  - "GB-vless-1"
+  - "CA-vless-1"
+  - "SG-vless-1"
+  - "FR-vless-1"
+  - "NL-vless-1"
+  - "PL-vless-1"
+  - "US-vless-3"
+rules:
+- MATCH,PROXY
